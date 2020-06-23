@@ -1,4 +1,4 @@
-[![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/logo-large.png)](https://erratums.com)
+[![](https://raw.githubusercontent.com/ajumalp/Smart-Home/master/Other/Images/Logo/erratums%20128x128.png)](https://erratums.com)
 ### Erratum Solutions
 * [Visit our site](https://erratums.com)   
 * [Visit our online store](https://erratums.com/ocart2)
