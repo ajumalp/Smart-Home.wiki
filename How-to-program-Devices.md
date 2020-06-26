@@ -26,4 +26,13 @@ Once you have the programmer or TTL to USB converter you can start programming E
 1. Open the **SS-ESP01S.ino** in Arduino IDE
 1. Select the Board Type as **ESP8266 Generic**
 1. Select the port 
-1. Upload the code 
+1. You need to get the **`Device ID`** and **`UniqueID`** for each device from device table. Refer the below image for that. 
+![](https://raw.githubusercontent.com/ajumalp/Smart-Home/master/Other/Images/Screenshots/get-device-id-uniqueid.png)
+1. Currently you need to find the **`Device ID`** and **`Unique ID`** from the devices table by searching for the device name. A user interface will be implemented soon for this 
+1. Be careful about the **`SERIAL_BAUD_RATE`**. For 2 channel and 4 channel module set it to `115200` and for 1 channel module set it to `9600`. 
+ ```
+ // Don't forget to chnage Baud Rate to 9600 for 1 Channel ESP01S Relay Board { Ajmal }     
+ // #define SERIAL_BAUD_RATE 9600     
+ #define SERIAL_BAUD_RATE 115200
+ ```
+8. You can upload the code now
