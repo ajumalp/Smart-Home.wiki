@@ -31,10 +31,10 @@ Once you have the programmer or TTL to USB converter you can start programming E
 <table>
    <tr>
       <th>
-         <img src="https://raw.githubusercontent.com/ajumalp/Smart-Home/master/Other/Images/Screenshots/device-show-details-popup.jpeg" height=25%/>
+         <img src="https://raw.githubusercontent.com/ajumalp/Smart-Home/master/Other/Images/Screenshots/device-show-details-popup.jpeg" height=20%/>
       </th>
       <th>
-         <img src="https://raw.githubusercontent.com/ajumalp/Smart-Home/master/Other/Images/Screenshots/device-details.popup.jpg" height=25%/>
+         <img src="https://raw.githubusercontent.com/ajumalp/Smart-Home/master/Other/Images/Screenshots/device-details.popup.jpg" height=20%/>
       </th>
    </tr>
 </table>
